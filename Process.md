@@ -6,3 +6,5 @@ a unique feel while at the same time, providing a DEEP functionality. The result
 
 
 ![](https://github.com/ItsOkayItsOfficial/project3/raw/master/assets/images/user_flow(UML).png)
+
+### ![](https://github.com/ItsOkayItsOfficial/project3/raw/devops/assets/images/capture.png)
