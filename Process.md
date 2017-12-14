@@ -1,4 +1,4 @@
-## # Our Process - 
+ # Our Process - 
 We knew we needed to delegate early. We split up our tasks and immediately attacked. 
 Utlizing an agile/scrum methodology to create our application; we dived into work. The process was sure-footed 
 at every turn. Using each of our strengths to truly create something that will help budding developers. We wanted to give it 
