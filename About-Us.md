@@ -13,7 +13,7 @@ Skilled in creating deep web applications that can be used across multiple platf
 
 # Kui Eugenio
 ## Back End Developer- 
-Highly trained and skilled developers are rare to come by but Kui is here and ready made. Problem solving is a crucial skill to have in web development; Kui Eugenio has turned that skill into a way of life. Find a challenge. Find a solution. Create a more efficient solution. Kui excels at API development. He continues to shatter the mold of "good" developer and forces his way into the conversation of "great" developer.
+Highly trained and skilled developers are rare to come by but Kui is here and ready made. Problem solving is a crucial skill to have in web development; Kui Eugenio has turned that skill into a way of life. Find a challenge. Find a solution. Create a more efficient solution. Kui excels at API development. Kui excels at finding the best use of technology at low cost to the user and business. He can flawlessly execute even the most complex coding procedures. Whittling them down into small, creative and functional lines of code. He continues to shatter the mold of "good" developer and forces his way into the conversation of "great" developer.
 
 # Jason Summers-
 ## Dev Ops-
