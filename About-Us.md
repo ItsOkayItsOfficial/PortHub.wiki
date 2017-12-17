@@ -17,7 +17,7 @@ Highly trained and skilled developers are rare to come by but Kui is here and re
 
 # Jason Summers-
 ## Dev Ops-
-Sometimes you don't need the best, you need results. Enter Jason C. Summers. Need a database connected? Done. Need a JQuery method on the front end? Done. A jack of all trades and master of none. Proficient in the most widely used programming languages, but always on the hunt to learn more. Whether it be a navbar that needs to be updated or an API that needs integration, Jason is there to do it all. Marketing, Advertising, Content Management and Development Operations is Jason's bread and butter. Success comes from hard work and preparation and you can tell that's been engraved into his brain. 
+Sometimes you don't need the best, you need results. Enter Jason C. Summers. Need a database connected? Done. Need a JQuery method on the front end? Done. A jack of all trades and master of none. Proficient in the most widely used programming languages, but always on the hunt to learn more. Whether it be a navbar that needs to be updated or an API that needs integration, Jason is there to do it all. Marketing, Advertising, Content Management and Development Operations is Jason's bread and butter. Success comes from hard work and preparation, that's a Jason Summers lifestyle.
 
 
  
