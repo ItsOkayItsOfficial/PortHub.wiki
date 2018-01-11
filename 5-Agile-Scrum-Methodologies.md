@@ -7,8 +7,8 @@
 ## -Daily Scrum Meetings/Stand ups
 <br>
 <hr>
-https://github.com/ItsOkayItsOfficial/project3/blob/devops/assets/images/work5.png?raw=true
-
+![](https://github.com/ItsOkayItsOfficial/project3/blob/devops/assets/images/work5.png?raw=true)
+-We met daily to review code and work on deliverable's.
 -Sprint Reviews/Sprint Retrospectives
 
 -Product Owner 
